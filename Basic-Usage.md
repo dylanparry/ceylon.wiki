@@ -19,7 +19,7 @@ There is no need to download or reference a TypeScript definition file as the so
 Add the following code to your HTML file:
 
 ```html
-<script src="https://unpkg.com/ceylon@0.2.0/lib/umd/ceylon.min.js"></script>
+<script src="https://unpkg.com/ceylon/lib/umd/ceylon.min.js"></script>
 ```
 
 Ceylon is then exposed as `window.expect`.

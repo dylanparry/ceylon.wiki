@@ -12,10 +12,10 @@ Once you have imported it, you can write a custom assertion as follows:
 
 ```typescript
 assert({
-	assertion: boolean,
-	message: string,
-	actual: T,
-	expected: T,
+    assertion: boolean,
+    message: string,
+    actual: T,
+    expected: T,
 });
 ```
 
@@ -32,10 +32,10 @@ const actual = 2 + 2;
 const expected = 5;
 
 assert({
-	assertion: actual === expected,
-	message 'Expected 2 plus 2 to equal 5',
-	actual:  actual,
-	expected: expected,
+    assertion: actual === expected,
+    message 'Expected 2 plus 2 to equal 5',
+    actual:  actual,
+    expected: expected,
 });
 ```
 

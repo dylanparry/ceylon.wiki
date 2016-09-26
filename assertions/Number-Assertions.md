@@ -11,11 +11,19 @@
 expect(item: number).toBeLessThan(value: number, message?: string): this;
 ```
 
+### Aliases
+
+* toBeFewerThan
+
 ## toBeLessThanOrEqualTo
 
 ```typescript
 expect(item: number).toBeLessThanOrEqualTo(value: number, message?: string): this;
 ```
+
+### Aliases
+
+* toBeFewerThanOrEqualTo
 
 ## toBeGreaterThan
 
@@ -23,8 +31,15 @@ expect(item: number).toBeLessThanOrEqualTo(value: number, message?: string): thi
 expect(item: number).toBeGreaterThan(value: number, message?: string): this;
 ```
 
+### Aliases
+
+* toBeMoreThan
+
 ## toBeGreaterThanOrEqualTo
 
 ```typescript
 expect(item: number).toBeGreaterThanOrEqualTo(value: number, message?: string): this;
 ```
+### Aliases
+
+* toBeMoreThanOrEqualTo

@@ -4,4 +4,4 @@ It is based upon the API for [expect](https://github.com/mjackson/expect/), with
 
 Ceylon aims to simplify unit testing in TypeScript by making it easy to write assertions.
 
-Next: [Installation]('/Installation)
+Next: [Installation](./Installation)

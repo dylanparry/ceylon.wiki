@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [Referencing Ceylon](#Referencing-ceylon)
+1. [Referencing Ceylon](#referencing-ceylon)
 	* [npm package](#npm-package)
 	* [UMD build for using in browsers](#umd-build-for-using-in-browsers)
 2. [Basic Assertions](#basic-assertions)

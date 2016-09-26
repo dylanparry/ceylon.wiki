@@ -41,7 +41,7 @@ assert({
 
 Which if tested using Mocha, would output something like:
 
-> ```
+> ```diff
 > AssertionError: Expected 2 plus 2 to equal 5
 > + expected - actual
 > -4

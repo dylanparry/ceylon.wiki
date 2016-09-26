@@ -8,6 +8,8 @@
 6. [toExcludeKeys](#toexcludekeys)
 7. [toHaveLength](#tohavelength)
 8. [toNotHaveLength](#tonothavelength)
+9. [toBeEmpty](#tobeempty)
+10. [toNotBeEmpty](#tonotbeempty)
 
 ## toInclude
 
@@ -82,4 +84,16 @@ expect(item: T[]).toHaveLength(value: number, message?: string): this;
 
 ```typescript
 expect(item: T[]).toNotHaveLength(value: number, message?: string): this;
+```
+
+## toBeEmpty
+
+```typescript
+expect(item: T[]).toBeEmpty(message?: string): this;
+```
+
+## toNotBeEmpty
+
+```typescript
+expect(item: T[]).toNotBeEmpty(message?: string): this;
 ```

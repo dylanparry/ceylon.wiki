@@ -8,6 +8,8 @@
 6. [toExcludeKey](#toexcludekey)
 7. [toIncludeKeys](#toincludekeys)
 8. [toExcludeKeys](#toexcludekeys)
+9. [toBeEmpty](#tobeempty)
+10. [toNotBeEmpty](#tonotbeempty)
 
 ## toBeA
 
@@ -91,3 +93,15 @@ expect(item: Object).toExcludeKeys(key: string[], message?: string): this;
 
 * toNotIncludeKeys
 * toNotContainKeys
+
+## toBeEmpty
+
+```typescript
+expect(item: Object).toBeEmpty(message?: string): this;
+```
+
+## toNotBeEmpty
+
+```typescript
+expect(item: Object).toNotBeEmpty(message?: string): this;
+```

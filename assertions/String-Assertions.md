@@ -6,6 +6,8 @@
 4. [toExclude]()
 5. [toHaveLength]()
 6. [toNotHaveLength]()
+7. [toBeEmpty](#tobeempty)
+8. [toNotBeEmpty](#tonotbeempty)
 
 ## toMatch
 
@@ -51,3 +53,16 @@ expect(item: string).toHaveLength(value: number, message?: string): this;
 ```typescript
 expect(item: string).toNotHaveLength(value: number, message?: string): this;
 ```
+
+## toBeEmpty
+
+```typescript
+expect(item: string).toBeEmpty(message?: string): this;
+```
+
+## toNotBeEmpty
+
+```typescript
+expect(item: string).toNotBeEmpty(message?: string): this;
+```
+

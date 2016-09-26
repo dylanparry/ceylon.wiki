@@ -1,3 +1,11 @@
+## Table of Contents
+
+1. [Referencing Ceylon](#Referencing-ceylon)
+	* [npm package](#npm-package)
+	* [UMD build for using in browsers](#umd-build-for-using-in-browsers)
+2. [Basic Assertions](#basic-assertions)
+3. [Chaining Assertions](#chaining-assertions)
+
 ## Referencing Ceylon
 
 ### npm package
@@ -34,3 +42,15 @@ expect(1 + 2).toBe(3); // Throws an AssertionError
 ```
 
 See the [full list of assertion types](./Assertions) for more details on the different types of assertions that can be made.
+
+## Chaining Assertions
+
+All assertions can be chained, for example:
+
+```typescript
+expect(100)
+    .toExist()
+    .toBeLessThan(200)
+    .toBeGreaterThan(50)
+    .toNotBe(90);
+```

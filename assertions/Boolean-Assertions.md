@@ -1,7 +1,7 @@
 ## Table of Contents
 
-1. toBeTrue
-2. toBeFalse
+1. [toBeTrue](#tobetrue)
+2. [toBeFalse](#tobefalse)
 
 ## toBeTrue
 

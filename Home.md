@@ -1,4 +1,4 @@
-![Ceylon](https://raw.githubusercontent.com/dylanparry/ceylon/master/logo.png)
+<img src="https://raw.githubusercontent.com/dylanparry/ceylon/master/logo.png" width="237" height="94" alt="Ceylon" />
 
 Ceylon is an assertion library for unit testing written in TypeScript. It can be used in TypeScript or in plain old JavaScript.
 

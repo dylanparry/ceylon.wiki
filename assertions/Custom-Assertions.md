@@ -37,6 +37,13 @@ assert({
 	actual:  actual,
 	expected: expected,
 });
-
-// AssertionError: Expected 2 plus 2 to equal 5
 ```
+
+Which if tested using Mocha, would output something like:
+
+> ```
+> AssertionError: Expected 2 plus 2 to equal 5
+> + expected - actual
+> -4
+> +5
+> ```

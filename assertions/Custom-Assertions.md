@@ -2,10 +2,10 @@ Custom assertions can be written using `assert`. You can import this into your c
 
 ```typescript
 // TypeScript or ES6
-import assert from 'ceylon/lib/assert';
+import { assert } from 'ceylon';
 
 // CommonJS
-const assert = require('ceylon/lib/assert');
+const assert = require('ceylon').assert;
 ```
 
 Once you have imported it, you can write a custom assertion as follows:

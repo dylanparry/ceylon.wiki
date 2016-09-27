@@ -2,8 +2,8 @@ Using Ceylon with TypeScript will provide you with full Intellisense within your
 
 ## Table of Contents
 1. [Basic Assertions](#basic-assertions)
-2. [Assertions by Type](#assertions-by-type)
-3. [Custom Assertions](#custom-assertions)
+1. [Assertions by Type](#assertions-by-type)
+1. [Custom Assertions](#custom-assertions)
 
 ## Basic Assertions
 

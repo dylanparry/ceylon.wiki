@@ -11,6 +11,8 @@
 1. [toBeEmpty](#tobeempty)
 1. [toNotBeEmpty](#tonotbeempty)
 
+***
+
 ## toBeA
 
 ```typescript
@@ -20,6 +22,8 @@ expect(item: Object).toBeA(constructor: Function, message?: string): this;
 ### Aliases
 
 * toBeAn
+
+***
 
 ## toNotBeA
 
@@ -31,6 +35,8 @@ expect(item: Object).toNotBeA(constructor: Function, message?: string): this;
 
 * toNotBeAn
 
+***
+
 ## toInclude
 
 ```typescript
@@ -40,6 +46,8 @@ expect(item: Object).toInclude(value: Object, message?: string): this;
 ### Aliases
 
 * toContain
+
+***
 
 ## toExclude
 
@@ -52,6 +60,8 @@ expect(item: Object).toExclude(value: Object, message?: string): this;
 * toNotInclude
 * toNotContain
 
+***
+
 ## toIncludeKey
 
 ```typescript
@@ -61,6 +71,8 @@ expect(item: Object).toIncludeKey(key: string, message?: string): this;
 ### Aliases
 
 * toContainKey
+
+***
 
 ## toExcludeKey
 
@@ -73,6 +85,8 @@ expect(item: Object).toExcludeKey(key: string, message?: string): this;
 * toNotIncludeKey
 * toNotContainKey
 
+***
+
 ## toIncludeKeys
 
 ```typescript
@@ -82,6 +96,8 @@ expect(item: Object).toIncludeKeys(key: string[], message?: string): this;
 ### Aliases
 
 * toContainKeys
+
+***
 
 ## toExcludeKeys
 
@@ -94,11 +110,15 @@ expect(item: Object).toExcludeKeys(key: string[], message?: string): this;
 * toNotIncludeKeys
 * toNotContainKeys
 
+***
+
 ## toBeEmpty
 
 ```typescript
 expect(item: Object).toBeEmpty(message?: string): this;
 ```
+
+***
 
 ## toNotBeEmpty
 

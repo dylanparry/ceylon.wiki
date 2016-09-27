@@ -1,13 +1,13 @@
 ## Table of Contents
 
 1. [toMatch]()
-2. [toNotMatch]()
-3. [toInclude]()
-4. [toExclude]()
-5. [toHaveLength]()
-6. [toNotHaveLength]()
-7. [toBeEmpty](#tobeempty)
-8. [toNotBeEmpty](#tonotbeempty)
+1. [toNotMatch]()
+1. [toInclude]()
+1. [toExclude]()
+1. [toHaveLength]()
+1. [toNotHaveLength]()
+1. [toBeEmpty](#tobeempty)
+1. [toNotBeEmpty](#tonotbeempty)
 
 ## toMatch
 

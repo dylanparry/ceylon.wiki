@@ -1,9 +1,9 @@
 ## Table of Contents
 
 1. [toBeLessThan](#tobelessthan)
-2. [toBeLessThanOrEqualTo](#tobelessthanorequalto)
-3. [toBeGreaterThan](#tobegreaterthan)
-4. [toBeGreaterThanOrEqualTo](#tobegreaterthanorequalto)
+1. [toBeLessThanOrEqualTo](#tobelessthanorequalto)
+1. [toBeGreaterThan](#tobegreaterthan)
+1. [toBeGreaterThanOrEqualTo](#tobegreaterthanorequalto)
 
 ## toBeLessThan
 

@@ -152,6 +152,7 @@ Outputs an optional `message` in case of a failed assertion.
 expect('').toBeEmpty();
 
 expect('I am a string!').toBeEmpty(); // Assertion Error
+```
 
 ***
 

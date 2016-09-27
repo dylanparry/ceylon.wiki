@@ -55,6 +55,18 @@ expect('I am a string').toNotMatch(/^.*string$/); // Assertion Error
 expect(item: string).toInclude(value: string, message?: string): this;
 ```
 
+Asserts that the string `item` contains the string `value`.
+
+Outputs an optional `message` in case of a failed assertion.
+
+### Example
+
+```typescript
+expect('I am a string').toInclude('am');
+
+expect('I am a string').toInclude('not'); // Assertion Error
+```
+
 ### Aliases
 
 * toContain
@@ -65,6 +77,18 @@ expect(item: string).toInclude(value: string, message?: string): this;
 
 ```typescript
 expect(item: string).toExclude(value: string, message?: string): this;
+```
+
+Asserts that the string `item` does not include the string `value`.
+
+Outputs an optional `message` in case of a failed assertion.
+
+### Example
+
+```typescript
+expect('I am a string').toExclude('not');
+
+expect('I am a string').toExclude('am'); // Assertion Error
 ```
 
 ### Aliases
@@ -80,12 +104,34 @@ expect(item: string).toExclude(value: string, message?: string): this;
 expect(item: string).toHaveLength(value: number, message?: string): this;
 ```
 
+Asserts that the length of the string `item` is equal to `value`.
+
+### Example
+
+```typescript
+expect('I am a string!').toHaveLength(14);
+
+expect('I am a string!').toHaveLength(10); // Assertion Error
+```
+
 ***
 
 ## toNotHaveLength
 
 ```typescript
 expect(item: string).toNotHaveLength(value: number, message?: string): this;
+```
+
+Asserts that the length of the string `item` is not equal to `value`.
+
+Outputs an optional `message` in case of a failed assertion.
+
+### Example
+
+```typescript
+expect('I am a string!').toNotHaveLength(10);
+
+expect('I am a string!').toNotHaveLength(14); // Assertion Error
 ```
 
 ***
@@ -96,6 +142,17 @@ expect(item: string).toNotHaveLength(value: number, message?: string): this;
 expect(item: string).toBeEmpty(message?: string): this;
 ```
 
+Asserts that the length of the string `item` is equal to `0`.
+
+Outputs an optional `message` in case of a failed assertion.
+
+### Example
+
+```typescript
+expect('').toBeEmpty();
+
+expect('I am a string!').toBeEmpty(); // Assertion Error
+
 ***
 
 ## toNotBeEmpty
@@ -103,3 +160,14 @@ expect(item: string).toBeEmpty(message?: string): this;
 ```typescript
 expect(item: string).toNotBeEmpty(message?: string): this;
 ```
+
+Asserts that the length of the string `item` is not equal to `0`.
+
+Outputs an optional `message` in case of a failed assertion.
+
+### Example
+
+```typescript
+expect('I am a string!').toNotBeEmpty();
+
+expect('').toNotBeEmpty(); // Assertion Error

@@ -1,15 +1,15 @@
 ## Table of Contents
 
 1. [toBeA](#tobea)
-2. [toNotBeA](#tonotbea)
-3. [toInclude](#toinclude)
-4. [toExclude](#toexclude)
-5. [toIncludeKey](#toincludekey)
-6. [toExcludeKey](#toexcludekey)
-7. [toIncludeKeys](#toincludekeys)
-8. [toExcludeKeys](#toexcludekeys)
-9. [toBeEmpty](#tobeempty)
-10. [toNotBeEmpty](#tonotbeempty)
+1. [toNotBeA](#tonotbea)
+1. [toInclude](#toinclude)
+1. [toExclude](#toexclude)
+1. [toIncludeKey](#toincludekey)
+1. [toExcludeKey](#toexcludekey)
+1. [toIncludeKeys](#toincludekeys)
+1. [toExcludeKeys](#toexcludekeys)
+1. [toBeEmpty](#tobeempty)
+1. [toNotBeEmpty](#tonotbeempty)
 
 ## toBeA
 

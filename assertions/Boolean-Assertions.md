@@ -3,6 +3,8 @@
 1. [toBeTrue](#tobetrue)
 1. [toBeFalse](#tobefalse)
 
+***
+
 ## toBeTrue
 
 ```typescript
@@ -20,6 +22,8 @@ expect(2 + 2 === 4).toBeTrue();
 
 expect(2 + 2 === 5).toBeTrue(); // Assertion Error
 ```
+
+***
 
 ## toBeFalse
 

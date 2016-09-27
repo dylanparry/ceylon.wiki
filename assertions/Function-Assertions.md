@@ -7,6 +7,8 @@
 1. [toIncludeKeys](#toincludekeys)
 1. [toExcludeKeys](#toexcludekeys)
 
+***
+
 ## toThrow
 
 ```typescript
@@ -15,11 +17,15 @@ expect(item: Function).toThrow(error?: RegExp, message?: string): this;
 expect(item: Function).toThrow(error?: Function, message?: string): this;
 ```
 
+***
+
 ## toNotThrow
 
 ```typescript
 expect(item: Function).toNotThrow(message?: string): this;
 ```
+
+***
 
 ## toIncludeKey
 
@@ -27,9 +33,13 @@ expect(item: Function).toNotThrow(message?: string): this;
 expect(item: Function).toIncludeKey(key: string, message?: string): this;
 ```
 
+***
+
 ### Aliases
 
 * toContainKey
+
+***
 
 ## toExcludeKey
 
@@ -42,6 +52,8 @@ expect(item: Function).toExcludeKey(key: string, message?: string): this;
 * toNotIncludeKey
 * toNotContainKey
 
+***
+
 ## toIncludeKeys
 
 ```typescript
@@ -51,6 +63,8 @@ expect(item: Function).toIncludeKeys(key: string[], message?: string): this;
 ### Aliases
 
 * toContainKeys
+
+***
 
 ## toExcludeKeys
 

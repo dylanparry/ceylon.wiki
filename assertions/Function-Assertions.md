@@ -1,11 +1,11 @@
 ## Table of Contents
 
 1. [toThrow](#tothrow)
-2. [toNotThrow](#tonotthrow)
-3. [toIncludeKey](#toincludekey)
-4. [toExcludeKey](#toexcludekey)
-5. [toIncludeKeys](#toincludekeys)
-6. [toExcludeKeys](#toexcludekeys)
+1. [toNotThrow](#tonotthrow)
+1. [toIncludeKey](#toincludekey)
+1. [toExcludeKey](#toexcludekey)
+1. [toIncludeKeys](#toincludekeys)
+1. [toExcludeKeys](#toexcludekeys)
 
 ## toThrow
 

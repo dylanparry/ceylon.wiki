@@ -5,6 +5,8 @@
 1. [toBeGreaterThan](#tobegreaterthan)
 1. [toBeGreaterThanOrEqualTo](#tobegreaterthanorequalto)
 
+***
+
 ## toBeLessThan
 
 ```typescript
@@ -26,6 +28,8 @@ expect(100).toBeLessThan(50); // Assertion Error
 ### Aliases
 
 * toBeFewerThan
+
+***
 
 ## toBeLessThanOrEqualTo
 
@@ -51,6 +55,8 @@ expect(100).toBeLessThanOrEqualTo(50); // Assertion Error
 
 * toBeFewerThanOrEqualTo
 
+***
+
 ## toBeGreaterThan
 
 ```typescript
@@ -72,6 +78,8 @@ expect(100).toBeGreaterThan(200); // Assertion Error
 ### Aliases
 
 * toBeMoreThan
+
+***
 
 ## toBeGreaterThanOrEqualTo
 

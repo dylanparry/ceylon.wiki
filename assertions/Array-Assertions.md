@@ -1,15 +1,15 @@
 ## Table of Contents
 
 1. [toInclude](#toinclude)
-2. [toExclude](#toexclude)
-3. [toIncludeKey](#toincludekey)
-4. [toExcludeKey](#toexcludekey)
-5. [toIncludeKeys](#toincludekeys)
-6. [toExcludeKeys](#toexcludekeys)
-7. [toHaveLength](#tohavelength)
-8. [toNotHaveLength](#tonothavelength)
-9. [toBeEmpty](#tobeempty)
-10. [toNotBeEmpty](#tonotbeempty)
+1. [toExclude](#toexclude)
+1. [toIncludeKey](#toincludekey)
+1. [toExcludeKey](#toexcludekey)
+1. [toIncludeKeys](#toincludekeys)
+1. [toExcludeKeys](#toexcludekeys)
+1. [toHaveLength](#tohavelength)
+1. [toNotHaveLength](#tonothavelength)
+1. [toBeEmpty](#tobeempty)
+1. [toNotBeEmpty](#tonotbeempty)
 
 ## toInclude
 

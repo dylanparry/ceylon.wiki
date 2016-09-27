@@ -6,6 +6,8 @@
 1. [Basic Assertions](#basic-assertions)
 1. [Chaining Assertions](#chaining-assertions)
 
+***
+
 ## Referencing Ceylon
 
 ### npm package
@@ -32,6 +34,8 @@ Add the following code to your HTML file:
 
 Ceylon is then exposed as `window.expect`.
 
+***
+
 ## Basic Assertions
 
 Here is a simple assertion that can be performed once you've referenced Ceylon:
@@ -43,6 +47,8 @@ expect(1 + 2).toBe(3); // Throws an AssertionError
 
 See the [full list of assertion types](./Assertions) for more details on the different types of assertions that can be made.
 
+***
+
 ## Chaining Assertions
 
 All assertions can be chained, for example:
@@ -50,6 +56,7 @@ All assertions can be chained, for example:
 ```typescript
 expect(100)
     .toExist()
+    .toBeA('number')
     .toBeLessThan(200)
     .toBeGreaterThan(50)
     .toNotBe(90);

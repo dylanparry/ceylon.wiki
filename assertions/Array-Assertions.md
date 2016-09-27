@@ -17,6 +17,10 @@
 expect(item: T[]).toInclude(value: T, message?: string): this;
 ```
 
+Asserts that the array `item` includes `value`.
+
+Outputs an optional `message` in case of a failed assertion.
+
 ### Aliases
 
 * toContain
@@ -26,6 +30,10 @@ expect(item: T[]).toInclude(value: T, message?: string): this;
 ```typescript
 expect(item: T[]).toExclude(value: T, message?: string): this;
 ```
+
+Asserts that the array `item` does not include `value`.
+
+Outputs an optional `message` in case of a failed assertion.
 
 ### Aliases
 
@@ -38,6 +46,10 @@ expect(item: T[]).toExclude(value: T, message?: string): this;
 expect(item: T[]).toIncludeKey(key: number, message?: string): this;
 ```
 
+Asserts that the array `item` includes the `key`.
+
+Outputs an optional `message` in case of a failed assertion.
+
 ### Aliases
 
 * toContainKey
@@ -47,6 +59,10 @@ expect(item: T[]).toIncludeKey(key: number, message?: string): this;
 ```typescript
 expect(item: T[]).toExcludeKey(key: number, message?: string): this;
 ```
+
+Asserts that the array `item` does not include the `key`.
+
+Outputs an optional `message` in case of a failed assertion.
 
 ### Aliases
 
@@ -59,6 +75,10 @@ expect(item: T[]).toExcludeKey(key: number, message?: string): this;
 expect(item: T[]).toIncludeKeys(keys: number[], message?: string): this;
 ```
 
+Asserts that the array `item` contains all of the `keys`.
+
+Outputs an optional `message` in case of a failed assertion.
+
 ### Aliases
 
 * toContainKeys
@@ -68,6 +88,10 @@ expect(item: T[]).toIncludeKeys(keys: number[], message?: string): this;
 ```typescript
 expect(item: T[]).toExcludeKeys(keys: number[], message?: string): this;
 ```
+
+Asserts that the array `item` does not contain any of the `keys`.
+
+Outputs an optional `message` in case of a failed assertion.
 
 ### Aliases
 
@@ -80,11 +104,19 @@ expect(item: T[]).toExcludeKeys(keys: number[], message?: string): this;
 expect(item: T[]).toHaveLength(value: number, message?: string): this;
 ```
 
+Asserts that the number of items contained in the array `item` is equal to `value`.
+
+Outputs an optional `message` in case of a failed assertion.
+
 ## toNotHaveLength
 
 ```typescript
 expect(item: T[]).toNotHaveLength(value: number, message?: string): this;
 ```
+
+Asserts that the number of items contained in the array `item` is no equal to `value`.
+
+Outputs an optional `message` in case of a failed assertion.
 
 ## toBeEmpty
 
@@ -92,8 +124,16 @@ expect(item: T[]).toNotHaveLength(value: number, message?: string): this;
 expect(item: T[]).toBeEmpty(message?: string): this;
 ```
 
+Asserts that the array `item` contains no items.
+
+Outputs an optional `message` in case of a failed assertion.
+
 ## toNotBeEmpty
 
 ```typescript
 expect(item: T[]).toNotBeEmpty(message?: string): this;
 ```
+
+Asserts that the array `item` contains items.
+
+Outputs an optional `message` in case of a failed assertion.

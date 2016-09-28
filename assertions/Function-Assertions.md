@@ -89,7 +89,7 @@ Outputs an optional `message` in case of a failed assertion.
 class MyClass {
     public name: string;
 
-    constructor(name: string) {
+    public constructor(name: string) {
         this.name = name;
     }
 }
@@ -121,7 +121,7 @@ Outputs an optional `message` in case of a failed assertion.
 class MyClass {
     public name: string;
 
-    constructor(name: string) {
+    public constructor(name: string) {
         this.name = name;
     }
 }
@@ -155,7 +155,7 @@ class MyClass {
     public name: string;
     public age: number;
 
-    constructor(name: string, age: number) {
+    public constructor(name: string, age: number) {
         this.name = name;
         this.age = age;
     }
@@ -189,7 +189,7 @@ class MyClass {
     public name: string;
     public age: number;
 
-    constructor(name: string, age: number) {
+    public constructor(name: string, age: number) {
         this.name = name;
         this.age = age;
     }

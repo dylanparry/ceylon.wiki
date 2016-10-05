@@ -5,6 +5,7 @@
 1. [toInclude]()
 1. [toExclude]()
 1. [toHaveLength]()
+
 ***
 
 ## toMatch

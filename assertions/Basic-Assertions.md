@@ -1,13 +1,15 @@
 ## Table of Contents
 
 1. [toExist](#toexist)
-2. [toNotExist](#tonotexist)
-3. [toBe](#tobe)
-4. [toNotBe](#tonotbe)
-5. [toEqual](#toequal)
-6. [toNotEqual](#tonotequal)
-7. [toBeA](#tobea)
-8. [toNotBeA](#tonotbea)
+1. [toNotExist](#tonotexist)
+1. [toBe](#tobe)
+1. [toNotBe](#tonotbe)
+1. [toEqual](#toequal)
+1. [toNotEqual](#tonotequal)
+1. [toBeA](#tobea)
+1. [toNotBeA](#tonotbea)
+
+***
 
 ## toExist
 
@@ -41,6 +43,8 @@ expect('I am a string').toExist();
 expect('').toExist(); // Assertion Error
 ```
 
+***
+
 ## toNotExist
 
 ```typescript
@@ -73,6 +77,8 @@ expect('').toNotExist();
 expect(false).toNotExist(); // Assertion Error
 ```
 
+***
+
 ## toBe
 
 ```typescript
@@ -90,6 +96,8 @@ expect(50 + 50).toBe(100);
 
 expect('I am a string').toBe('I AM A STRING'); // Assertion Error
 ```
+
+***
 
 ## toNotBe
 
@@ -109,6 +117,8 @@ expect('I am a string').toNotBe('I AM A STRING');
 expect(50 + 50).toNotBe(100); // Assertion Error
 ```
 
+***
+
 ## toEqual
 
 ```typescript
@@ -127,6 +137,8 @@ expect({ id: 1, name: 'Example' }).toEqual({ id: 1, name: 'Example' });
 expect({ id: 1, name: 'Example' }).toEqual({ id: 2, name: 'Example' }); // Assertion Error
 ```
 
+***
+
 ## toNotEqual
 
 ```typescript
@@ -144,6 +156,8 @@ expect({ id: 1, name: 'Example' }).toNotEqual({ id: 2, name: 'Example' });
 
 expect({ id: 1, name: 'Example' }).toNotEqual({ id: 1, name: 'Example' }); // Assertion Error
 ```
+
+***
 
 ## toBeA
 
@@ -166,6 +180,8 @@ expect('100').toBeA('number'); // Assertion Error
 ### Aliases
 
 * toBeAn
+
+***
 
 ## toNotBeA
 

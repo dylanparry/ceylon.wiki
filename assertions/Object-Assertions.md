@@ -8,8 +8,6 @@
 1. [toExcludeKey](#toexcludekey)
 1. [toIncludeKeys](#toincludekeys)
 1. [toExcludeKeys](#toexcludekeys)
-1. [toBeEmpty](#tobeempty)
-1. [toNotBeEmpty](#tonotbeempty)
 
 ***
 
@@ -298,43 +296,3 @@ expect(myObject).toExcludeKeys(['name', 'description']); // Assertion Error
 
 * toNotIncludeKeys
 * toNotContainKeys
-
-***
-
-## toBeEmpty
-
-```typescript
-expect(item: Object).toBeEmpty(message?: string): this;
-```
-
-Asserts that the object `item` does not have any of its own properties.
-
-Outputs an optional `message` in case of a failed assertion.
-
-### Example
-
-```typescript
-expect({}).toBeEmpty();
-
-expect({ id: 1 }).toBeEmpty(); // Assertion Error
-```
-
-***
-
-## toNotBeEmpty
-
-```typescript
-expect(item: Object).toNotBeEmpty(message?: string): this;
-```
-
-Asserts that the object `item` has properties.
-
-Outputs an optional `message` in case of a failed assertion.
-
-### Example
-
-```typescript
-expect({ id: 1 }).toNotBeEmpty();
-
-expect({}).toNotBeEmpty(); // Assertion Error
-```

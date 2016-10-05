@@ -7,7 +7,6 @@
 1. [toIncludeKeys](#toincludekeys)
 1. [toExcludeKeys](#toexcludekeys)
 1. [toHaveLength](#tohavelength)
-1. [toNotHaveLength](#tonothavelength)
 
 ***
 
@@ -174,24 +173,4 @@ Outputs an optional `message` in case of a failed assertion.
 expect([1, 2, 3]).toHaveLength(3);
 
 expect([1, 2, 3]).toHaveLength(4); // Assertion Error
-```
-
-***
-
-## toNotHaveLength
-
-```typescript
-expect(item: T[]).toNotHaveLength(value: number, message?: string): this;
-```
-
-Asserts that the number of items contained in the array `item` is no equal to `value`.
-
-Outputs an optional `message` in case of a failed assertion.
-
-### Example
-
-```typescript
-expect([1, 2, 3]).toNotHaveLength(4);
-
-expect([1, 2, 3]).toNotHaveLength(3); // Assertion Error
 ```

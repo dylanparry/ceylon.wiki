@@ -2,6 +2,7 @@
 * [Installation](./Installation)
 * [Basic Usage](./Basic-Usage)
 * [Assertions](./Assertions)
+    * [Basic Assertions](./Basic-Assertions)
     * [Arrays](./Array-Assertions)
     * [Booleans](./Boolean-Assertions)
     * [Functions](./Function-Assertions)
